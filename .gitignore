@@ -1,4 +1,15 @@
-.ipynb_checkpoints/
+# Virtual environment
+.venv/
+
+# Python cache
 __pycache__/
 *.pyc
-*.pkl
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# macOS files
+.DS_Store
